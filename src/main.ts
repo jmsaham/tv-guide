@@ -6,7 +6,6 @@ class TVGuide {
   private gridData: EPGData | null = null;
   private currentFilter: FilterType = 'all';
   private favorites: Set<string> = new Set();
-  private selectedProgramme: Programme | null = null;
   private searchQuery: string = '';
   private nowLineInterval: number | null = null;
   private clockInterval: number | null = null;
@@ -490,7 +489,6 @@ class TVGuide {
   }
 
   private showProgrammeDetail(prog: Programme, channel: Channel) {
-    this.selectedProgramme = prog;
     
     const panel = document.getElementById('detail-panel');
     const content = document.getElementById('detail-content');
@@ -542,7 +540,6 @@ class TVGuide {
   private hideDetailPanel() {
     const panel = document.getElementById('detail-panel');
     panel?.classList.remove('open');
-    this.selectedProgramme = null;
   }
 
   private toggleFavorite(channelId: string) {
