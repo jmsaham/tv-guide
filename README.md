@@ -82,7 +82,12 @@ Modern browsers with ES2020+ support:
 
 ## Security
 
-The EPG source URL and credentials are only used server-side in the ingest script. They are never exposed to the client or included in the built assets.
+**Important**: The EPG source URL and credentials are hardcoded in `scripts/ingest_epg.py` for convenience. They are only used server-side during the ingest process and are never exposed to the client or included in the built assets. 
+
+If you plan to make this repository public, you should:
+1. Move credentials to environment variables
+2. Rotate the credentials with your IPTV provider
+3. Add `scripts/ingest_epg.py` to `.gitignore` if it contains sensitive data
 
 ## License
 
