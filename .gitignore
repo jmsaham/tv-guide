@@ -12,6 +12,10 @@ dist
 dist-ssr
 *.local
 
+# EPG data - full.json is too large for GitHub (121MB)
+# Run 'python3 scripts/ingest_epg.py' to generate it
+public/data/full.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json

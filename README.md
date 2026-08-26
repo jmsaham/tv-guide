@@ -15,14 +15,22 @@ A polished, searchable TV guide web app for browsing IPTV channels and programme
 
 ## Quick Start
 
-### Development Server
+### Initial Setup
 
 ```bash
+# Install dependencies
 npm install
+
+# Generate EPG data (required on first run)
+python3 scripts/ingest_epg.py
+
+# Start development server
 npm run dev
 ```
 
 The app will be available at `http://localhost:4827`
+
+**Note**: The `full.json` file (121MB) is not included in the repository due to GitHub's 100MB file size limit. You must run the ingest script to generate it. The `grid.json` file (3.1MB) is included for quick testing.
 
 ### Production Build
 
