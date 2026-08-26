@@ -40,7 +40,7 @@ python3 scripts/ingest_epg.py
 ```
 
 This downloads the latest EPG (~148MB XML), parses it, and generates:
-- `public/data/grid.json` (~3MB) - Curated ~150 US channels for the main grid
+- `public/data/grid.json` (~3MB) - Curated ~1000 quality channels for the main grid
 - `public/data/full.json` (~121MB) - All channels with valid data for search
 
 ### Automated Daily Refresh
